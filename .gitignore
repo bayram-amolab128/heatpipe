@@ -42,7 +42,17 @@
 # Build directories
 build/
 Build/
-build-*/
+!build/*.exe
+!Build/*.exe
+
+# Ignore all ASL generated build contents
+ASL-0.1.7/build-asl/
+ASL-0.1.7/build-asl-static/
+
+# Ignore massive .vti files everyuwhere
+*.vti
+
+
 
 # CMake generated files
 CMakeFiles/

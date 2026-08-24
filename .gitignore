@@ -47,7 +47,10 @@ Build/
 
 # Ignore all ASL generated build contents
 ASL-0.1.7/build-asl/
-ASL-0.1.7/build-asl-static/
+!ASL-0.1.7/build-asl-static/
+
+#Ignore misc (contains huge vti data)
+misc/*
 
 # Ignore massive .vti files everyuwhere
 *.vti

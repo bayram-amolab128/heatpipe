@@ -1,0 +1,37 @@
+#
+# Advanced Simulation Library <http://asl.org.il>
+# 
+# Copyright 2015 Avtech Scientific <http://avtechscientific.com>
+#
+#
+# This file is part of Advanced Simulation Library (ASL).
+#
+# ASL is free software: you can redistribute it and/or modify it
+# under the terms of the GNU Affero General Public License as
+# published by the Free Software Foundation, version 3 of the License.
+#
+# ASL is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with ASL. If not, see <http://www.gnu.org/licenses/>.
+#
+
+prefix=C:/Program Files (x86)/ASL
+exec_prefix=${prefix}/bin
+libdir=${prefix}/lib
+includedir=${prefix}/include/ASL
+
+Name: ASL
+Description: Advanced Simulation Library is a free and open source hardware accelerated multiphysics simulation platform.
+URL: http://asl.org.il
+Version: 0.1.7
+# ToDo:
+# 1. use Requires?
+# 2. use Libs.private?
+# Libs.private: C:/msys64/mingw64/lib/libOpenCL.dll.a
+# Libs: -L${libdir} -laslacl -laslnum -laslnumext -laslcommon -lasl -laslvtk
+Libs: -L${libdir} -laslacl -laslnum -laslnumext -laslcommon -lasl -laslvtk C:/msys64/mingw64/lib/libOpenCL.dll.a
+Cflags: -I${includedir}

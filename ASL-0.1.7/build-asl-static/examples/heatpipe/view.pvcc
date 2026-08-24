@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<PVCameraConfiguration description="ParaView camera configuration" version="1.0">
+  <Proxy group="views" type="RenderView" id="12693" servers="21">
+    <Property name="CameraPosition" id="12693.CameraPosition" number_of_elements="3">
+      <Element index="0" value="1195.2916970018546"/>
+      <Element index="1" value="106.34363957495762"/>
+      <Element index="2" value="-0.10587049282277887"/>
+    </Property>
+    <Property name="CameraFocalPoint" id="12693.CameraFocalPoint" number_of_elements="3">
+      <Element index="0" value="0.1917564497939092"/>
+      <Element index="1" value="2.18683880778645"/>
+      <Element index="2" value="0.2904775798942411"/>
+    </Property>
+    <Property name="CameraViewUp" id="12693.CameraViewUp" number_of_elements="3">
+      <Element index="0" value="-0.0003303918709204687"/>
+      <Element index="1" value="0.007596123493896155"/>
+      <Element index="2" value="0.9999710944567733"/>
+    </Property>
+    <Property name="CenterOfRotation" id="12693.CenterOfRotation" number_of_elements="3">
+      <Element index="0" value="0"/>
+      <Element index="1" value="-0.30701732635498047"/>
+      <Element index="2" value="2.1929779052734375"/>
+    </Property>
+    <Property name="RotationFactor" id="12693.RotationFactor" number_of_elements="1">
+      <Element index="0" value="1"/>
+    </Property>
+    <Property name="CameraViewAngle" id="12693.CameraViewAngle" number_of_elements="1">
+      <Element index="0" value="30"/>
+    </Property>
+    <Property name="CameraParallelScale" id="12693.CameraParallelScale" number_of_elements="1">
+      <Element index="0" value="310.4871479526792"/>
+    </Property>
+    <Property name="CameraParallelProjection" id="12693.CameraParallelProjection" number_of_elements="1">
+      <Element index="0" value="0"/>
+      <Domain name="bool" id="12693.CameraParallelProjection.bool"/>
+    </Property>
+  </Proxy>
+</PVCameraConfiguration>

@@ -1,0 +1,26 @@
+xmin = -150.0     l= 30cm, d=1 inch, cL =  4 inch 
+xmax = 150.0
+ymin = -150.0
+ymax = 150.0
+zmin = 0.0
+zmax = 150.0
+zr = 15.0
+yr = 15.0
+xr = 15.0
+xcold = 40.0
+ycold = 40.0
+zcold = 40.0
+sample_lx = 20.0 
+sample_ly = 20.0
+sample_lz = 4.0
+sample_x = 0.0
+sample_y = 0.0
+sample_z = -13.0 
+
+T = {588.0}  // {300 to 400 C}, 
+P = {5.0, 10, 15} //{500mTorr to 2 Torr}
+
+A1 = 10.34540
+B1 = 8345.574
+C1 =-0.00008840
+D1 =-0.68106

@@ -29,13 +29,9 @@
 *.smod
 
 # Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+#add all`
 
 # Executables
-*.exe
 *.out
 *.app
 
